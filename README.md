@@ -33,7 +33,7 @@ Estatísticas
 <a href="https://github.com/moonhmej?tab=repositories">
 <img src="https://img.shields.io/badge/MEUS_REPOSITÓRIOS-0a0f1c?style=for-the-badge&logo=github&logoColor=1f6feb&labelColor=0a0f1c&color=1f6feb">
 </a>
-</p>Meus projetos públicos estão em construção (ou escondidos por preguiça), mas fique à vontade para explorar o que tenho até agora! 🚧
+</p>Meus projetos são bons somente quando quero (ou escondidos por preguiça), mas, fique à vontade para explorar o que tenho até agora! 🚧
 
 Atividade
 
