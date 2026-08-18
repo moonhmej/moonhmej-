@@ -87,5 +87,5 @@ Contatos
 </p>
 
 <p align="center">
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMBHYzR-s4VOIAEt_NN32aVJJ6GB-IxquhrddmwTihJA&s=10" width="400">
+<img src="https://i.makeagif.com/media/1-13-2026/ed3Viv.gif" width="400">
 </p>
