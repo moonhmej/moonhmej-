@@ -55,7 +55,7 @@ Tecnologias e Ferramentas
 
 Projetos
 <p align="center">
-<a href="https://github.com/Vicav87?tab=repositories">
+<a href="https://github.com/moonhmej?tab=repositories">
 <img src="https://img.shields.io/badge/MEUS_REPOSITÓRIOS-0a0f1c?style=for-the-badge&logo=github&logoColor=1f6feb&labelColor=0a0f1c&color=1f6feb">
 </a>
 </p>
@@ -77,7 +77,7 @@ Contatos
 </a>
 
 <a>
-<img src="https://img.shields.io/badge/Discord-cafezinvlr-0a2540?style=for-the-badge&logo=discord&logoColor=white">
+<img src="https://discord.com/channels/@mediscord&logoColor=white">
 </a>
 
 <a href="https://github.com/Vicav87">
