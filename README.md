@@ -72,15 +72,15 @@ Atividade
 Contatos
 <p align="center">
 
-<a href="https://www.instagram.com/vicav_87?igsh=MTBlOXluMnozdTlkbQ==">
+<a href="https://www.instagram.com/Kauã?igsh=MTBlOXluMnozdTlkbQ==">
 <img src="https://img.shields.io/badge/Instagram-0a2540?style=for-the-badge&logo=instagram&logoColor=white">
 </a>
 
 <a>
-<img src="https://discord.com/channels/@mediscord&logoColor=white">
+<img src="https://discord.com/channels/@mestyle=for-the-badge&logo=Discord&logoColor=white">
 </a>
 
-<a href="https://github.com/Vicav87">
+<a href="https://github.com/moonhmej">
 <img src="https://img.shields.io/badge/GitHub-0a0f1c?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
