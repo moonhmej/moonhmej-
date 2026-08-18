@@ -1,44 +1,91 @@
-<h2 data-importer="text" align="center">Hey 👋🏻 hoopers welcome to my world🌑</h2>
+<!-- BANNER GIF -->
+<p align="center">
+<img src="https://i.pinimg.com/originals/e4/5d/72/e45d72ddca1dcc0e266c940757f070ba.gif" width="500">
+</p>
 
-###
+<h1 align="center">moonhmej</h1>
 
-<div data-importer="techs" align="center">
-  <img src="https://skillicons.dev/icons?i=ts" height="60" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nextjs" height="60" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="60" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/storybook/storybook-original.svg" height="60" alt="storybook logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=graphql" height="60" alt="graphql logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=go" height="60" alt="go logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=rust" height="60" alt="rust logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nestjs" height="60" alt="nestjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=aws" height="60" alt="amazonwebservices logo"  />
-</div>
+<p align="center">
+Dev Aleatório •hmej.lol• Bots • Linux • java
+</p>
 
-###
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=Vicav87&label=PROFILE+VIEWS&color=0a2540&style=for-the-badge">
+</p>
 
-<div data-importer="image" align="center">
-  <img data-importer="image" height="200" src="https://i.pinimg.com/originals/e4/5d/72/e45d72ddca1dcc0e266c940757f070ba.gif"  />
-</div>
+Sobre 🌑
 
-###
+hey 👋🏻 hoopers welcome to my world 🌑 apenas um desenvolvedor que curte criar códigos e destruir seguranças por tédio 🤘🏻
 
-<div data-importer="socials" align="center">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
-  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
-  <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitch logo"  />
-  <img src="https://img.shields.io/static/v1?message=dev.to&logo=dev.to&label=&color=0A0A0A&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="devto logo"  />
-</div>
+O que eu faço e uso:
 
-###
+     💻 Frontend e um pouco de Backend: Tentando sobreviver no mundo web.
+     🐍 Python & Bots: Criando automações e bots pro Discord.
+     🎮 CronusZen: Já fiz scripts na linguagem deles (sim, é estranho, mas é interessante!).
+     🐧 Linux EndeavourOS: A vida é muito curta para usar Windows.
+     📱 Termux: Levando o terminal no bolso e hackeando pelo celular.
 
+Estatísticas
+<p align="center">
+
+<img height="170" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=moonhmej &show_icons=true&bg_color=0a0f1c&title_color=1f6feb&text_color=ffffff&icon_color=1f6feb&hide_border=true">
+
+<img height="170" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Vicav87&layout=compact&bg_color=0a0f1c&title_color=1f6feb&text_color=ffffff&hide_border=true">
+
+</p>
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=Vicav87&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+Tecnologias e Ferramentas
+<p align="center">
+
+<img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
+<img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
+<img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
+<img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
+<img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">
+<img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg">
+<img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg">
+
+</p>
+
+Projetos
+<p align="center">
+<a href="https://github.com/Vicav87?tab=repositories">
+<img src="https://img.shields.io/badge/MEUS_REPOSITÓRIOS-0a0f1c?style=for-the-badge&logo=github&logoColor=1f6feb&labelColor=0a0f1c&color=1f6feb">
+</a>
+</p>
+
+    Meus projetos públicos estão em construção (ou escondidos por preguiça), mas fique à vontade para explorar o que tenho até agora! 🚧
+
+Atividade
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vicav87&bg_color=0a0f1c&color=1f6feb&line=1f6feb&point=ffffff&hide_border=true">
+
+</p>
+
+Contatos
+<p align="center">
+
+<a href="https://www.instagram.com/vicav_87?igsh=MTBlOXluMnozdTlkbQ==">
+<img src="https://img.shields.io/badge/Instagram-0a2540?style=for-the-badge&logo=instagram&logoColor=white">
+</a>
+
+<a>
+<img src="https://img.shields.io/badge/Discord-cafezinvlr-0a2540?style=for-the-badge&logo=discord&logoColor=white">
+</a>
+
+<a href="https://github.com/Vicav87">
+<img src="https://img.shields.io/badge/GitHub-0a0f1c?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</p>
+
+<p align="center">
+<img src="https://c.tenor.com/kwsgs2ln7UsAAAAC/tenor.gif" width="400">
+</p>
