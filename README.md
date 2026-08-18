@@ -65,7 +65,7 @@ Projetos
 Atividade
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vicav87&bg_color=0a0f1c&color=1f6feb&line=1f6feb&point=ffffff&hide_border=true">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=moonhmej &bg_color=0a0f1c&color=1f6feb&line=1f6feb&point=ffffff&hide_border=true">
 
 </p>
 
@@ -87,5 +87,5 @@ Contatos
 </p>
 
 <p align="center">
-<img src="https://c.tenor.com/kwsgs2ln7UsAAAAC/tenor.gif" width="400">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMBHYzR-s4VOIAEt_NN32aVJJ6GB-IxquhrddmwTihJA&s=10" width="400">
 </p>
