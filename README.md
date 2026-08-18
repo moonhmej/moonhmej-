@@ -11,10 +11,11 @@ hey 👋🏻 hoopers welcome to my world 🌑 apenas um desenvolvedor que curte 
 O que eu faço e uso:
 
  💻 Frontend e um pouco de Backend: Tentando sobreviver no mundo web.
- 🐍 Python & Bots: Criando automações e bots pro Discord.
- 🎮 CronusZen: Já fiz scripts na linguagem deles (sim, é estranho, mas é interessante!).
- 🐧 Linux EndeavourOS: A vida é muito curta para usar Windows.
+ 🫪 Javascript & Bots: Criando automações e bots pro Discord.
+ 🎮 CronusZen: Já fiz scripts na linguagem deles (sim, é bizarro, mas é brutal!).
+ 🐧 Linux arch: A vida é muito curta para usar Windows.
  📱 Termux: Levando o terminal no bolso e hackeando pelo celular.
+ 😏 utilizando poucos recursos para hackear coisas utilizando o básico por diversão.
 
 Estatísticas
 
